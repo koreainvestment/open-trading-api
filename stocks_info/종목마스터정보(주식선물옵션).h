@@ -6,6 +6,7 @@ typedef struct
     char    info_type[1];           /* 1:코스피 주식선물 2:코스피 주식선물 SP 	*/
 									/* 3:코스닥 주식선물 4:코스닥 주식선물 SP 	*/
                                     /* 5:주식 콜옵션 6:주식 풋옵션              */
+                                    /* 7:ETF 선물 8:ETF 선물 스프레드           */
     char    shrn_iscd[SZ_SHRNCODE]; /* 단축코드                                 */
     char    stnd_iscd[SZ_STNDCODE]; /* 표준코드                                 */
     char    kor_name[SZ_KORNAME];   /* 한글종목명                               */
